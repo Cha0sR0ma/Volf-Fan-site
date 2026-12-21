@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волк — Ну, погоди! | Сайт-визитка</title>
+    <meta name="description" content="Сайт-визитка, посвящённый Волку из мультсериала «Ну, погоди!»: биография, галерея, игра и контакты.">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link rel="icon" href="assets/icons/icon1.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="header__container">
+            <a href="#hero" class="logo">
+                <span class="logo__mark"></span>
+                <span class="logo__text">ВОЛК</span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list" id="navList">
+                    <li><a href="#about" class="nav__link">Биография</a></li>
+                    <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    <li><a href="#game" class="nav__link">Игра</a></li>
+                    <li><a href="#contact" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <a href="#about" class="btn btn--outline header__btn">
+                Узнать больше
+                <span class="btn__icon">↓</span>
+            </a>
+
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero-секция -->
+        <section id="hero" class="hero">
+            <div class="hero__bg">
+                <img src="assets/images/frames/image21.webp" alt="Волк из мультфильма «Ну, погоди!»">
+                <div class="hero__gradient"></div>
+            </div>
+
+            <div class="hero__meta hero__meta--left">
+                <span class="hero__meta-dot"></span>
+                АРХИВ АНИМАЦИИ
+            </div>
+            <div class="hero__meta hero__meta--right">
+                01 / 1969
+            </div>
+
+            <div class="hero__content">
+                <p class="hero__label">ДОСЬЕ ПЕРСОНАЖА</p>
+                <h1 class="hero__title">ВОЛК</h1>
+                <p class="hero__subtitle">Главный антагонист с добрым сердцем</p>
+                <p class="hero__quote">«Ну, заяц, погоди!»</p>
+                <a href="#about" class="btn btn--primary hero__btn">
+                    Узнать больше
+                    <span class="btn__icon">↓</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Биография -->
+        <section id="about" class="section about">
+            <div class="section__container">
+                <h2 class="section__title">Биография</h2>
+                <div class="about__grid">
+                    <div class="about__text">
+                        <p>Волк — главный антигерой советского мультсериала «Ну, погоди!», созданного студией «Союзмультфильм» в 1969 году. Хотя он постоянно охотится за Зайцем, его нельзя назвать злодеем: скорее, это неуклюжий хулиган, который раз за разом попадает в нелепые ситуации.</p>
+                        <p>Несмотря на внешнюю грубость, Волк — персонаж многогранный: он играет на гитаре, любит петь, знаком с фигурным катанием и балетом, а также виртуозно управляет любой техникой.</p>
+                        <blockquote class="about__quote">«Ну, Заяц, погоди!»</blockquote>
+                    </div>
+                    <div class="about__image">
+                        <img src="assets/images/static/static2.png" alt="Волк играет на гитаре">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section id="gallery" class="section gallery">
+            <div class="section__container">
+                <h2 class="section__title">Галерея кадров</h2>
+                <div class="gallery__grid">
+                    <img src="assets/images/frames/image1.webp" alt="Кадр 1" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image2.webp" alt="Кадр 2" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image3.webp" alt="Кадр 3" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image4.webp" alt="Кадр 4" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image5.webp" alt="Кадр 5" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image6.webp" alt="Кадр 6" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image7.webp" alt="Кадр 7" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image8.webp" alt="Кадр 8" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image9.webp" alt="Кадр 9" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image10.webp" alt="Кадр 10" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image11.webp" alt="Кадр 11" class="gallery__img" loading="lazy">
+                    <img src="assets/images/frames/image12.webp" alt="Кадр 12" class="gallery__img" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+                <!-- Игра -->
+                <section id="game" class="section game-section">
+                    <div class="section__container">
+                        <h2 class="section__title">Волк ловит яйца</h2>
+        
+                        <div class="console" id="console">
+                            <!-- Внешняя зелёная рамка / корпус -->
+                            <div class="console__body">
+                                <!-- Левая панель -->
+                                <div class="console__side console__side--left">
+                                    <div class="im-badge">ИМ</div>
+                                    <div class="round-btns">
+                                        <button class="round-btn" id="btnLeft" aria-label="Влево">
+                                            <span class="round-btn__inner"></span>
+                                        </button>
+                                        <button class="round-btn" id="btnRight" aria-label="Вправо">
+                                            <span class="round-btn__inner"></span>
+                                        </button>
+                                    </div>
+                                </div>
+        
+                                <!-- Центральный экран -->
+                                <div class="console__center">
+                                    <div class="console__top-title">НУ , ПОГОДИ !</div>
+                                    <div class="lcd-bezel">
+                                        <div class="lcd-frame">
+                                            <canvas id="gameCanvas" width="640" height="520"></canvas>
+                                        </div>
+                                    </div>
+                                    <div class="console__bottom-title">ЭЛЕКТРОНИКА</div>
+                                </div>
+        
+                                <!-- Правая панель -->
+                                <div class="console__side console__side--right">
+                                    <div class="mini-controls">
+                                        <div class="mini-row">
+                                            <button class="mini-btn" id="btnGameA" title="Режим А (обычный)"></button>
+                                            <span class="mini-label">ИГРА А</span>
+                                            <button class="sound-icon" id="btnSound" title="Звук">♪</button>
+                                        </div>
+                                        <div class="mini-row">
+                                            <button class="mini-btn" id="btnGameB" title="Режим Б (быстрый)"></button>
+                                            <span class="mini-label">ИГРА Б</span>
+                                        </div>
+                                        <div class="mini-row">
+                                            <button class="mini-btn" id="btnScreen" title="Пауза / Старт"></button>
+                                            <span class="mini-label">СТАРТ</span>
+                                        </div>
+                                    </div>
+                                    <div class="round-btns">
+                                        <button class="round-btn" id="btnStartRight" aria-label="Старт / Влево">
+                                            <span class="round-btn__inner"></span>
+                                        </button>
+                                        <button class="round-btn" id="btnRight2" aria-label="Вправо">
+                                            <span class="round-btn__inner"></span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+        
+                            <!-- HUD под консолью -->
+                            <div class="game-hud">
+                                <div class="game-hud__item">Очки: <strong id="gameScore">0</strong></div>
+                                <div class="game-hud__item">Жизни: <strong id="gameLives">3</strong></div>
+                                <div class="game-hud__item">Уровень: <strong id="gameLevel">1</strong></div>
+                                <div class="game-hud__item">Режим: <strong id="gameMode">A</strong></div>
+                            </div>
+                            <p class="game-hint">Управление: <strong>← / →</strong>, свайпы или круглые кнопки консоли. <strong>СТАРТ</strong> — старт/пауза.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Контакты / Форма -->
+                <section id="contact" class="section contact">
+                    <div class="section__container">
+                        <h2 class="section__title">Напишите нам</h2>
+        
+                        <!-- Контактные данные -->
+                        <div class="contact__info">
+                            <div class="contact__info-item">
+                                <span class="contact__info-label">Email:</span>
+                                <a href="mailto:samohvalovronan0824@gmail.com">samohvalovronan0824@gmail.com</a>
+                            </div>
+                            <div class="contact__info-item">
+                                <span class="contact__info-label">Телефон:</span>
+                                <a href="tel:+79059523386">+7 (905) 952-33-86</a>
+                            </div>
+                        </div>
+        
+                        <!-- Форма Formspree -->
+                        <form
+                            action="https://formspree.io/f/maejpbzp"
+                            method="POST"
+                        >
+                            <!-- Скрытые поля Formspree -->
+                            <input type="hidden" name="_subject" value="Новое сообщение с сайта «Волк»">
+                            <input type="hidden" name="_replyto" id="replytoField" value="">
+                            <input type="text" name="_gotcha" style="display:none">
+        
+                            <div class="form-group">
+                                <label for="name">Имя</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    required
+                                    placeholder="Ваше имя"
+                                    autocomplete="name"
+                                >
+                            </div>
+        
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    required
+                                    placeholder="samohvalovronan0824@gmail.com"
+                                    autocomplete="email"
+                                >
+                            </div>
+        
+                            <div class="form-group">
+                                <label for="phone">Телефон (необязательно)</label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="+7 (905) 952-33-86"
+                                    autocomplete="tel"
+                                    pattern="^[+\d\s\-()]{7,20}$"
+                                >
+                            </div>
+        
+                            <div class="form-group">
+                                <label for="message">Сообщение</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    required
+                                    placeholder="Ваше сообщение..."
+                                ></textarea>
+                            </div>
+        
+                            <div class="form-group form-group--checkbox">
+                                <input type="checkbox" id="agree" name="agree" required>
+                                <label for="agree">Я согласен на обработку персональных данных</label>
+                            </div>
+        
+                            <button type="submit" class="btn btn--primary" id="formSubmitBtn">Отправить</button>
+                            <p class="form-status" id="formStatus"></p>
+                        </form>
+                    </div>
+                </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="footer__container">
+            <p>&copy; 2026 Студент Самохвалов Р.В. | Учебная практика УП 11</p>
+            <div class="footer__socials">
+                <a href="#" aria-label="VK">VK</a>
+                <a href="#" aria-label="Telegram">TG</a>
+            </div>
+        </div>
+    </footer>
+
+        <!-- Модальное окно с призом -->
+        <div class="reward-modal" id="rewardModal" aria-hidden="true">
+            <div class="reward-modal__content">
+                <button class="reward-modal__close" id="rewardClose" aria-label="Закрыть">×</button>
+                <h3 class="reward-modal__title">Поздравляем!</h3>
+                <p class="reward-modal__text" id="rewardText"></p>
+                <video class="reward-modal__video" id="rewardVideo" controls playsinline preload="metadata"></video>
+                <button class="btn btn--primary reward-modal__btn" id="rewardContinue">Продолжить игру</button>
+            </div>
+        </div>
+
+    <script src="scripts/script.js"></script>
+    <script src="scripts/game.js"></script>
+</body>
+</html>
