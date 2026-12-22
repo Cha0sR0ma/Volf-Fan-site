@@ -38,7 +38,7 @@
     // Пути указываются относительно index.html.
     // Файлы должны лежать в папке video/ внутри проекта.
     const REWARDS = [
-        { score: 2500, video: 'video/1 issue.mp4' },
+        { score: 2500, video: '.video/1 issue.mp4' },
     ];
     const shownRewards = new Set();
 
